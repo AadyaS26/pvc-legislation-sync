@@ -1,6 +1,6 @@
 {
-  "updated_at": 1796097629.4581149,
-  "updated_at_readable": "2026-12-01 04:00 UTC",
+  "updated_at": 1796212459.6030755,
+  "updated_at_readable": "2026-12-02 11:54 UTC",
   "count": 159,
   "states_covered": [
     "CA",
@@ -39,6 +39,26 @@
   "states_covered_count": 32,
   "bills": [
     {
+      "number": "HJR0071",
+      "title": "HIDRADENITIS SUPPURATIVA AWARE",
+      "state": "IL",
+      "relevance": 97,
+      "lastAction": "Motion to Suspend Rule 21 - Prevailed",
+      "lastActionDate": "2026-12-01",
+      "url": "https://legiscan.com/IL/bill/HJR0071/2025",
+      "matched_keyword": "hidradenitis suppurativa"
+    },
+    {
+      "number": "HB337",
+      "title": "Creates provisions relating to insurance coverage of biomarker testing",
+      "state": "MO",
+      "relevance": 99,
+      "lastAction": "Prefiled (H)",
+      "lastActionDate": "2026-12-01",
+      "url": "https://legiscan.com/MO/bill/HB337/2027",
+      "matched_keyword": "biomarker testing"
+    },
+    {
       "number": "HB11155",
       "title": "To amend title 38, United States Code, to establish a presumption that sarcoidosis is a service-connected disease for certain veterans.",
       "state": "US",
@@ -47,16 +67,6 @@
       "lastActionDate": "2026-11-24",
       "url": "https://legiscan.com/US/bill/HB11155/2025",
       "matched_keyword": "sarcoidosis"
-    },
-    {
-      "number": "HJR0071",
-      "title": "HIDRADENITIS SUPPURATIVA AWARE",
-      "state": "IL",
-      "relevance": 97,
-      "lastAction": "Referred to Rules Committee",
-      "lastActionDate": "2026-11-17",
-      "url": "https://legiscan.com/IL/bill/HJR0071/2025",
-      "matched_keyword": "hidradenitis suppurativa"
     },
     {
       "number": "A5770",
@@ -257,16 +267,6 @@
       "lastActionDate": "2026-06-02",
       "url": "https://legiscan.com/US/bill/HR1331/2025",
       "matched_keyword": "hidradenitis suppurativa"
-    },
-    {
-      "number": "HB05561",
-      "title": "An Act Concerning A Five-year Medicaid Rate Review, Dental Representation On A Medical Assistance Oversight Council, Biomarker Testing And Opioid Prescription Coverage Requirements And A Study Concerning Payment Of Spouses For State-subsidized Home Care.",
-      "state": "CT",
-      "relevance": 96,
-      "lastAction": "Signed by the Governor",
-      "lastActionDate": "2026-06-02",
-      "url": "https://legiscan.com/CT/bill/HB05561/2026",
-      "matched_keyword": "biomarker testing"
     },
     {
       "number": "SR170",
