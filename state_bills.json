@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796699096.8641927,
-  "updated_at_readable": "2026-12-08 03:04 UTC",
-  "count": 159,
+  "updated_at": 1796775150.1368287,
+  "updated_at_readable": "2026-12-09 00:12 UTC",
+  "count": 160,
   "states_covered": [
     "CA",
     "CT",
@@ -38,6 +38,16 @@
   ],
   "states_covered_count": 32,
   "bills": [
+    {
+      "number": "HB11207",
+      "title": "To amend title XVIII of the Social Security Act to impose requirements on Medicare Advantage plans with respect to part B drug step therapy protocols under the Medicare program.",
+      "state": "US",
+      "relevance": 99,
+      "lastAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "lastActionDate": "2026-12-03",
+      "url": "https://legiscan.com/US/bill/HB11207/2025",
+      "matched_keyword": "step therapy"
+    },
     {
       "number": "HJR0071",
       "title": "HIDRADENITIS SUPPURATIVA AWARE",
