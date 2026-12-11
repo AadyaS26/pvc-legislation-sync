@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796876486.7513206,
-  "updated_at_readable": "2026-12-10 04:21 UTC",
-  "count": 160,
+  "updated_at": 1796971312.6861594,
+  "updated_at_readable": "2026-12-11 06:41 UTC",
+  "count": 159,
   "states_covered": [
     "CA",
     "CT",
@@ -39,14 +39,14 @@
   "states_covered_count": 32,
   "bills": [
     {
-      "number": "HB11207",
-      "title": "To amend title XVIII of the Social Security Act to impose requirements on Medicare Advantage plans with respect to part B drug step therapy protocols under the Medicare program.",
-      "state": "US",
-      "relevance": 99,
-      "lastAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "lastActionDate": "2026-12-03",
-      "url": "https://legiscan.com/US/bill/HB11207/2025",
-      "matched_keyword": "step therapy"
+      "number": "A11057",
+      "title": "Requires the department of education, in consultation with the department of health, to develop informational materials on type 1 diabetes; requires such materials to be made available to schools providing elementary education through the department's website; requires schools to distribute such materials to parents and guardians of elementary school students and new students.",
+      "state": "NY",
+      "relevance": 98,
+      "lastAction": "delivered to governor",
+      "lastActionDate": "2026-12-04",
+      "url": "https://legiscan.com/NY/bill/A11057/2025",
+      "matched_keyword": "type 1 diabetes"
     },
     {
       "number": "HJR0071",
@@ -217,16 +217,6 @@
       "lastActionDate": "2026-06-15",
       "url": "https://legiscan.com/MA/bill/S2928/2025",
       "matched_keyword": "celiac disease"
-    },
-    {
-      "number": "A11057",
-      "title": "Requires the department of education, in consultation with the department of health, to develop informational materials on type 1 diabetes; requires such materials to be made available to schools providing elementary education through the department's website; requires schools to distribute such materials to parents and guardians of elementary school students and new students.",
-      "state": "NY",
-      "relevance": 98,
-      "lastAction": "RETURNED TO ASSEMBLY",
-      "lastActionDate": "2026-06-04",
-      "url": "https://legiscan.com/NY/bill/A11057/2025",
-      "matched_keyword": "type 1 diabetes"
     },
     {
       "number": "S10256",
