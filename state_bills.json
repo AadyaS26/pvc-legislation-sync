@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797222544.5811727,
-  "updated_at_readable": "2026-12-14 04:29 UTC",
-  "count": 159,
+  "updated_at": 1797332094.6771905,
+  "updated_at_readable": "2026-12-15 10:54 UTC",
+  "count": 160,
   "states_covered": [
     "CA",
     "CT",
@@ -38,6 +38,16 @@
   ],
   "states_covered_count": 32,
   "bills": [
+    {
+      "number": "HB551",
+      "title": "Creates provisions relating to insurance coverage of biomarker testing",
+      "state": "MO",
+      "relevance": 99,
+      "lastAction": "Prefiled (H)",
+      "lastActionDate": "2026-12-14",
+      "url": "https://legiscan.com/MO/bill/HB551/2027",
+      "matched_keyword": "biomarker testing"
+    },
     {
       "number": "A11057",
       "title": "Requires the department of education, in consultation with the department of health, to develop informational materials on type 1 diabetes; requires such materials to be made available to schools providing elementary education through the department's website; requires schools to distribute such materials to parents and guardians of elementary school students and new students.",
