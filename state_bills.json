@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797332094.6771905,
-  "updated_at_readable": "2026-12-15 10:54 UTC",
+  "updated_at": 1797403337.0152156,
+  "updated_at_readable": "2026-12-16 06:42 UTC",
   "count": 160,
   "states_covered": [
     "CA",
@@ -30,14 +30,25 @@
     "SC",
     "TN",
     "US",
+    "UT",
     "VA",
     "VT",
     "WA",
     "WI",
     "WV"
   ],
-  "states_covered_count": 32,
+  "states_covered_count": 33,
   "bills": [
+    {
+      "number": "SB0082",
+      "title": "Biomarker Testing Privacy",
+      "state": "UT",
+      "relevance": 99,
+      "lastAction": "LFA/ bill sent to agencies for fiscal input for SB0082 in Legislative Fiscal Agency",
+      "lastActionDate": "2026-12-15",
+      "url": "https://legiscan.com/UT/bill/SB0082/2027",
+      "matched_keyword": "biomarker testing"
+    },
     {
       "number": "HB551",
       "title": "Creates provisions relating to insurance coverage of biomarker testing",
@@ -617,16 +628,6 @@
       "lastActionDate": "2026-03-24",
       "url": "https://legiscan.com/RI/bill/H7539/2026",
       "matched_keyword": "step therapy"
-    },
-    {
-      "number": "SB1211",
-      "title": "In casualty insurance, further providing for coverage for biomarker testing.",
-      "state": "PA",
-      "relevance": 97,
-      "lastAction": "Referred to Human Services",
-      "lastActionDate": "2026-03-24",
-      "url": "https://legiscan.com/PA/bill/SB1211/2025",
-      "matched_keyword": "biomarker testing"
     },
     {
       "number": "HB237",
