@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797403337.0152156,
-  "updated_at_readable": "2026-12-16 06:42 UTC",
-  "count": 160,
+  "updated_at": 1797457906.3598535,
+  "updated_at_readable": "2026-12-16 21:51 UTC",
+  "count": 159,
   "states_covered": [
     "CA",
     "CT",
@@ -20,7 +20,6 @@
     "MS",
     "NC",
     "NE",
-    "NH",
     "NJ",
     "NY",
     "OH",
@@ -37,7 +36,7 @@
     "WI",
     "WV"
   ],
-  "states_covered_count": 33,
+  "states_covered_count": 32,
   "bills": [
     {
       "number": "SB0082",
@@ -148,26 +147,6 @@
       "lastActionDate": "2026-09-21",
       "url": "https://legiscan.com/PA/bill/HR620/2025",
       "matched_keyword": "sarcoidosis"
-    },
-    {
-      "number": "HB1638",
-      "title": "Creating a bypass mechanism for health insurer step therapy protocols when medically necessary.",
-      "state": "NH",
-      "relevance": 99,
-      "lastAction": "Subcommittee Work Session: 09/09/2026 10:00 am GP 229",
-      "lastActionDate": "2026-08-21",
-      "url": "https://legiscan.com/NH/bill/HB1638/2026",
-      "matched_keyword": "step therapy"
-    },
-    {
-      "number": "SB606",
-      "title": "Relative to insurance coverage for biomarker testing.",
-      "state": "NH",
-      "relevance": 99,
-      "lastAction": "Subcommittee Work Session: 09/09/2026 10:00 am GP 229",
-      "lastActionDate": "2026-08-21",
-      "url": "https://legiscan.com/NH/bill/SB606/2026",
-      "matched_keyword": "biomarker testing"
     },
     {
       "number": "SB3509",
@@ -628,6 +607,16 @@
       "lastActionDate": "2026-03-24",
       "url": "https://legiscan.com/RI/bill/H7539/2026",
       "matched_keyword": "step therapy"
+    },
+    {
+      "number": "SB1211",
+      "title": "In casualty insurance, further providing for coverage for biomarker testing.",
+      "state": "PA",
+      "relevance": 97,
+      "lastAction": "Referred to Human Services",
+      "lastActionDate": "2026-03-24",
+      "url": "https://legiscan.com/PA/bill/SB1211/2025",
+      "matched_keyword": "biomarker testing"
     },
     {
       "number": "HB237",
