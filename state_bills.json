@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797889545.755524,
-  "updated_at_readable": "2026-12-21 21:45 UTC",
+  "updated_at": 1797969498.62707,
+  "updated_at_readable": "2026-12-22 19:58 UTC",
   "count": 159,
   "states_covered": [
     "CA",
@@ -67,6 +67,16 @@
       "lastActionDate": "2026-12-04",
       "url": "https://legiscan.com/NY/bill/A11057/2025",
       "matched_keyword": "type 1 diabetes"
+    },
+    {
+      "number": "SB554",
+      "title": "Creates provisions relating to biomarker testing",
+      "state": "MO",
+      "relevance": 99,
+      "lastAction": "Prefiled",
+      "lastActionDate": "2026-12-03",
+      "url": "https://legiscan.com/MO/bill/SB554/2027",
+      "matched_keyword": "biomarker testing"
     },
     {
       "number": "HJR0071",
@@ -607,16 +617,6 @@
       "lastActionDate": "2026-03-24",
       "url": "https://legiscan.com/RI/bill/H7539/2026",
       "matched_keyword": "step therapy"
-    },
-    {
-      "number": "SB1211",
-      "title": "In casualty insurance, further providing for coverage for biomarker testing.",
-      "state": "PA",
-      "relevance": 97,
-      "lastAction": "Referred to Human Services",
-      "lastActionDate": "2026-03-24",
-      "url": "https://legiscan.com/PA/bill/SB1211/2025",
-      "matched_keyword": "biomarker testing"
     },
     {
       "number": "HB237",
