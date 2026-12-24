@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798054754.5469182,
-  "updated_at_readable": "2026-12-23 19:39 UTC",
-  "count": 159,
+  "updated_at": 1798141007.2635639,
+  "updated_at_readable": "2026-12-24 19:36 UTC",
+  "count": 160,
   "states_covered": [
     "CA",
     "CT",
@@ -38,6 +38,16 @@
   ],
   "states_covered_count": 32,
   "bills": [
+    {
+      "number": "SB599",
+      "title": "Creates provisions requiring health carriers or health benefit plans to provide coverage for biomarker testing for preeclampsia",
+      "state": "MO",
+      "relevance": 98,
+      "lastAction": "Prefiled",
+      "lastActionDate": "2026-12-17",
+      "url": "https://legiscan.com/MO/bill/SB599/2027",
+      "matched_keyword": "biomarker testing"
+    },
     {
       "number": "SB0082",
       "title": "Biomarker Testing Privacy",
