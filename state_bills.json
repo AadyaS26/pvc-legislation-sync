@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798577641.0722299,
-  "updated_at_readable": "2026-12-29 20:54 UTC",
-  "count": 160,
+  "updated_at": 1798674020.0999336,
+  "updated_at_readable": "2026-12-30 23:40 UTC",
+  "count": 159,
   "states_covered": [
     "CA",
     "CT",
@@ -1517,16 +1517,6 @@
       "lastActionDate": "2025-02-13",
       "url": "https://legiscan.com/GA/bill/HR262/2025",
       "matched_keyword": "lupus"
-    },
-    {
-      "number": "HB77",
-      "title": "Require DOH develop type 1 diabetes information for parents",
-      "state": "OH",
-      "relevance": 98,
-      "lastAction": "Referred to committee: Education",
-      "lastActionDate": "2025-02-12",
-      "url": "https://legiscan.com/OH/bill/HB77/2025",
-      "matched_keyword": "type 1 diabetes"
     },
     {
       "number": "SR146",
